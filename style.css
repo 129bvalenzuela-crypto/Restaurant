@@ -1,0 +1,108 @@
+body {
+  margin 0;
+  background-color: #0e3a40; 
+  font-family georgia, serif;
+  color: #ffffff;
+}
+#header {
+  background-color: #0e3a40
+  text-align: center;
+  padding: 50px 20px;
+}
+#footer {
+  back-groundcolor: #0e3a40;
+  text-align: center;
+  padding: 40px 20px;
+  color: #b5c9c6;
+}
+#footer p {
+  margin: 6px 0;
+}
+#category {
+  padding: 50px 20px;
+}
+#starters{
+  background-color: #163d3a;
+}
+#starters h2,
+#starters .price {
+  color: #7fd1c1
+}
+#mains {
+  background-color: #0a1824;
+}
+#mains h2,
+#mains .price {
+  color: #f0c14b
+  }
+#deserts {
+  background-color: #3b1a2c;
+}
+#deserts h2,
+#deserts .price {
+  color: #f09bc0;
+}
+#drinks {
+  background-color: #3b2e0c;
+}
+#drinks h2,
+#drinks .price {
+  color: #f2c14e;
+}
+.category h2
+.category u1 {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.category h2 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+.category h2 img {
+  width: 80px;
+  vertical-align: middle;
+  margin-right: 20px;
+}
+.category ul {
+  list-style:  none;
+  padding: 0;
+}
+.category li {
+  margin-bottom: 22px;
+}
+h1 {
+  margin: 0;
+  fontsize: 64px;
+  color: #f4f1ea;
+  letter-spacing: 2px;
+}
+.tagline {
+  margin: 10px 0 0 0;
+  font-size: 20px;
+  font-style: italic;
+  color: #9fd6cc;
+}
+strong {
+  font-size: 20px;
+  font-weight: bold;
+}
+.price {
+  font-size: 22px;
+  font-weight: bold;
+}
+.description {
+  margin: 8px 0 0 0;
+  font-size: 15px;
+  color: #a9b8b6;
+}
+.item {
+  display: flex;
+  align-items: baseline;
+}
+.dots {
+  flex: 1;
+  border-bottom: 2px dotted #9aa8a8;
+  margin: 0 8px;
+}
