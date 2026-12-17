@@ -137,8 +137,3 @@ strong {
   left: 350px;
   top: 30px;
 }
-.dots {
-  flex: 1;
-  border-bottom: 2px dotted #9aa8a8;
-  margin: 0 8px;
-}
