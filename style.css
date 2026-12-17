@@ -1,16 +1,15 @@
 body {
-  margin 0;
-  background-color: #0e3a40; 
-  font-family georgia, serif;
+  margin: 0;
+  background-color: #506726;
+  font-family: Georgia, serif;
   color: #ffffff;
 }
 #header {
-  background-color: #0e3a40
   text-align: center;
   padding: 50px 20px;
 }
 #footer {
-  back-groundcolor: #0e3a40;
+  background-color: #506726;
   text-align: center;
   padding: 40px 20px;
   color: #b5c9c6;
@@ -18,39 +17,52 @@ body {
 #footer p {
   margin: 6px 0;
 }
-#category {
+.category {
   padding: 50px 20px;
 }
-#starters{
-  background-color: #163d3a;
+.card {
+  background-color: #e3ba75;
+  border-radius: 50px;
+  height: 100px;
+  width: 70%;
+  position: relative;
+  left: 250px;
+  top: 30px;
 }
-#starters h2,
-#starters .price {
-  color: #7fd1c1
+.card2 {
+  background-color: #e3ba75;
+  border-radius: 50px;
 }
-#mains {
-  background-color: #0a1824;
+#Breakfast {
+  background-color: #506726;
 }
-#mains h2,
-#mains .price {
-  color: #f0c14b
-  }
-#deserts {
-  background-color: #3b1a2c;
+#Breakfast h2,
+#Breakfast .item {
+  color:#fffffe;
 }
-#deserts h2,
-#deserts .price {
+#Coffee {
+  background-color: #506726;
+}
+#Coffee h2,
+#Coffee .item {
+  color: #f0c14b;
+}
+#Baked {
+  background-color: #ff008c;
+}
+#Baked h2,
+#Baked .item {
   color: #f09bc0;
 }
-#drinks {
-  background-color: #3b2e0c;
+#Soups {
+  background-color: #b88401;
 }
-#drinks h2,
-#drinks .price {
+#Soups h2,
+#Soups .item {
   color: #f2c14e;
 }
-.category h2
-.category u1 {
+.category h2,
+.category ul {
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
@@ -74,7 +86,7 @@ body {
 }
 h1 {
   margin: 0;
-  fontsize: 64px;
+  font-size: 64px;
   color: #f4f1ea;
   letter-spacing: 2px;
 }
@@ -88,7 +100,7 @@ strong {
   font-size: 20px;
   font-weight: bold;
 }
-.price {
+.item {
   font-size: 22px;
   font-weight: bold;
 }
@@ -97,9 +109,33 @@ strong {
   font-size: 15px;
   color: #a9b8b6;
 }
-.item {
+.item1 {
   display: flex;
   align-items: baseline;
+   position: relative;
+  left: 350px;
+  top: 30px;
+}
+.item2 {
+  display: flex;
+  align-items: baseline;
+   position: relative;
+  left: 350px;
+  top: 30px;
+}
+.item3 {
+  display: flex;
+  align-items: baseline;
+   position: relative;
+  left: 350px;
+  top: 30px;
+}
+.item4 {
+  display: flex;
+  align-items: baseline;
+   position: relative;
+  left: 350px;
+  top: 30px;
 }
 .dots {
   flex: 1;
